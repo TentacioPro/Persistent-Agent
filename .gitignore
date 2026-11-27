@@ -6,10 +6,20 @@
 *.key
 *.crt
 credentials.json
+*.local.md
 
 # Build output and local state.
 .mda/
+.personal-agent/
 .venv/
+.uv-cache/
+graphify-out/
+*.gguf
+*.safetensors
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
 node_modules/
 __pycache__/
 .ruff_cache/

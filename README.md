@@ -31,6 +31,18 @@ it can run in the background to take work off your plate. Built on
 - **Integrations**: uses LangSmith Tool Gateway to access tools such as Gmail, GitHub, Slack, and Linear
 - **Browser use**: interacts with websites through a browser
 
+## Personal mode
+
+Run a single-user assistant in your terminal with a local model and SQLite. It remembers
+conversation context, drafts next steps for your goals, and turns corrections into lessons
+you can review before they shape later answers. [Run the personal edition](docs/personal.md).
+
+Use it for planning, drafting, recurring goal check-ins, and teaching the assistant your
+preferences. The roadmap covers a source-backed second brain and orchestration with a model
+configuration per role. [Use cases](docs/use-cases.md) · [Specifications](specs/INDEX.md)
+
+This repository builds on the MIT-licensed [LangChain Persistent Agent template](https://github.com/langchain-samples/Persistent-Agent).
+
 ## Quickstart
 
 **You'll need:**
